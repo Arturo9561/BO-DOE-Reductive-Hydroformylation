@@ -1,0 +1,12 @@
+botorch
+gpytorch
+torch
+numpy
+pandas
+scipy
+scikit-learn
+shap
+matplotlib
+Pillow
+jupyterlab
+ipykernel
